@@ -1,6 +1,6 @@
 doc_name = "Q3 report"      #string variable
 pages = 12          #integer variable
-price = 3.00        #float variable
+price = 3.00        #float variables
 is_draft = True     #boolean variable
 
 print(doc_name, pages, price, is_draft)
