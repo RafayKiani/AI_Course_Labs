@@ -18,3 +18,18 @@ print(10 // 4) #whole-number/floor division operator
 print(10 ** 4) #exponent operator
 print(7 // 2) #floor division operator
 print(7 % 2) #modulus operator
+
+
+
+print(f"SUFYAN SUFIII SOap")
+x=input("Enter number SUFIII SOap: ")
+y=input("Enter 2nd 8number SUFIII SOap: ")
+
+sum = float(x) + float(y) #float used to convert the input to a float
+sub = float(x) - float(y)
+mul = float(x) * float(y)
+Div = float(x) / float(y)
+print(f"Sum: {sum}")
+print(f"Subtraction: {sub}")
+print(f"Multiplication: {mul}")
+print(f"Division: {Div}")
